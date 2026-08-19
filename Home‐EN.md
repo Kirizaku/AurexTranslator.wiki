@@ -5,3 +5,7 @@ AurexTranslator is a real-time screen translation tool designed for gamers, visu
 ## 🚀 Quick Start
 New to AurexTranslator? Follow this step-by-step guide:
 - **[Quick Start](https://github.com/Kirizaku/AurexTranslator/wiki/Quick-Start)**
+
+## 🔊 Text-to-Speech
+Want the app to speak translations through a TTS server of your own?
+- **[Custom TTS Server](https://github.com/Kirizaku/AurexTranslator/wiki/Custom-TTS-Server)**
